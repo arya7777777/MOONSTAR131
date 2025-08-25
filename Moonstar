@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Encrypted Message 🔐</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #0b1020; color: #e8edff; display: flex; flex-direction: column; align-items: center; padding: 40px; }
+    .container { max-width: 700px; width: 100%; background: #121933; border-radius: 16px; padding: 30px; box-shadow: 0 8px 20px rgba(0,0,0,.5); }
+    h1 { text-align: center; margin-bottom: 20px; }
+    .message { background: #0c1432; padding: 20px; border-radius: 12px; font-family: monospace; font-size: 16px; word-break: break-all; }
+    button { margin-top: 20px; padding: 10px 16px; font-size: 16px; border-radius: 12px; border: none; cursor: pointer; background: linear-gradient(135deg,#446dff,#7a9cff); color: #0b1020; }
+    p { text-align: center; margin-top: 20px; font-size: 14px; color: #9fb0ff; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Daily Encrypted Message 🔐</h1>
+    <div id="latest-message" class="message">VGVzdCB0ZXN0IHRlc3QKCk5hbm51LiBJIG1pc3MgeW91LiAKCkknbGwgYWx3YXlzIHB1dCBhIGxpbmsgb24gY29tbWVudCBzZWN0aW9uIAoKTGluayBvcGVuIGtya2UgYWFwa28gbWVzc2FnZSBkaWtoZWdhIGFuZCB0aGVuIHZoYSBzZSBjb3B5IGtya2UgeW91IGNhbiB0cmFuc2xhdGUg</div>
+    <button onclick="copyMessage()">Copy Base64</button>
+    <p>Share this link everywhere. Every day we update the Base64 message in this same page.</p>
+  </div>  <script>
+    function copyMessage() {
+      const msg = document.getElementById('latest-message').textContent;
+      navigator.clipboard.writeText(msg).then(()=>{alert('Base64 message copied!');});
+    }
+  </script></body>
+</html>
